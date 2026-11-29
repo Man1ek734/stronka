@@ -1,0 +1,8 @@
+{
+  "promotion": {
+    "type": "none",
+    "percent": 0,
+    "multiplier": 1
+  },
+  "checkoutEnabled": false
+}
